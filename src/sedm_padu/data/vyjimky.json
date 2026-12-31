@@ -1,0 +1,505 @@
+{
+  "poznamka": "Výjimky, ověřené vzory, pohyblivé -e-, obourodná jména a tituly pro modul sedm_padu. Odděleno od kódu.",
+  "obourodna_jmena": [
+    "Alex", "Alexis", "Ariel", "Casey", "Charlie", "Chris", "Dominique",
+    "Jamie", "Jindra", "Jordan", "Kája", "Kerry", "Kim", "Lee", "Morgan",
+    "Nicola", "Míra", "Nikola", "Noa", "Pat", "René", "Robin", "Sam", "Sasha",
+    "Saša", "Sidney", "Sláva", "Taylor", "Tony", "Vlasta",
+    "Bao", "Billie", "Bobbie", "Ezra", "Frankie", "Gale", "Hai", "Ivica", "Jackie", "Jona",
+    "Jovica", "Leslie", "Luca", "Misha", "Nikša", "Sascha", "Siniša", "Stevie", "Vanja"
+  ],
+  "jinde_opacne_pohlavi": [
+    "Andrea", "Angel", "Karen", "Marian", "Simone"
+  ],
+  "zeny_na_souhlasku_nesklonne": [
+    "Agnes", "Alex", "Astrid", "Betty", "Carmen", "Cindy", "Dagmar", "Doris",
+    "Edith", "Elin", "Elisabeth", "Elizabeth", "Ellen", "Ester", "Esther",
+    "Evelin", "Evelyn", "Ingeborg", "Ingrid", "Iris", "Isabel", "Jasmin",
+    "Jennifer", "Jenny", "Judith", "Karen", "Karin", "Katrin", "Katy", "Kim",
+    "Kirsten", "Kristin", "Lilian", "Lillian", "Maren", "Margit", "Marion",
+    "Marlen", "Miriam", "Myriam", "Nancy", "Nelly", "Nicole", "Rachel",
+    "René", "Robin", "Ruth", "Rút", "Sharon", "Sigrid", "Susan", "Tammy",
+    "Vicky", "Vivien"
+  ],
+  "zeny_na_samohlasku_nesklonne": [
+    "Candace", "Candice", "Chloe", "Chloé", "Constance", "Florence", "Grace",
+    "Janice", "Joyce", "Naomi", "Noemi", "Zoe", "Zoé"
+  ],
+  "zenska_jmena_na_a": [
+    "Oksana", "Serena", "Shakira", "Ksenia", "Svitlana", "Ljudmyla", "Halyna",
+    "Iryna", "Tetjana", "Nadija", "Olena", "Nataliya", "Nataliia", "Yuliia",
+    "Viktorija", "Viktoriia", "Zuzanna", "Małgorzata", "Giulia", "Chiara", "Alessandra",
+    "Myroslava", "Alyona", "Aljona", "Valerija", "Lesja", "Lyudmila", "Yulia"
+  ],
+  "zeny_na_ca_mekke": [
+    "Anica", "Danica", "Divica", "Ivica", "Ljubica", "Marica", "Milica",
+    "Slavica", "Zlatica", "Zorica", "Ľubica"
+  ],
+  "muzska_domacka_na_a": [
+    "Fanda", "Ferda", "Franta", "Honza", "Illja", "Ilja", "Jára", "Jarda", "Jirka",
+    "Jura", "Kosťa", "Kuba", "Kuzma", "Láďa", "Lojza", "Mára", "Mikola", "Mustafa", "Mykola",
+    "Olda", "Ondra", "Ota", "Pepa", "Péťa", "Ríša", "Standa", "Tonda", "Venca",
+    "Vláďa", "Vojta", "Zbyňa", "Zdenda"
+  ],
+  "vietnamska_prijmeni": [
+    "Bui", "Cao", "Chu", "Dang", "Dao", "Dinh", "Do", "Doan", "Duong", "Ha",
+    "Ho", "Hoang", "Huynh", "Lai", "Lam", "Le", "Luong", "Luu", "Ly", "Mai",
+    "Ngo", "Nguyen", "Pham", "Phan", "Phung", "Quach", "Ta", "Thai", "Tran",
+    "Trinh", "Truong", "Tu", "Vo", "Vu", "Vuong"
+  ],
+  "muzi_vzor_kure": [
+    "Dítě", "Hrabě", "Kníže", "Kuře", "Markrabě", "Páže", "Poupě", "Purkrabě"
+  ],
+  "muzi_mekke_l": [
+    "Král"
+  ],
+  "muzi_mekke_s_z_c": [
+    "Aleš", "Alex", "Alois", "Ambrož", "Andrej", "Babiš", "Baláž", "Bartoš",
+    "Beneš", "Blažej", "Boris", "Bureš", "Denis", "Farkaš", "Felix", "Harris",
+    "James", "Jaroš", "Jonáš", "Jones", "Juraj", "Klimeš", "Kováč", "Kříž",
+    "Kubeš", "Kubiš", "Leoš", "Luis", "Lukáč", "Lukáš", "Ľuboš", "Mareš",
+    "Matej", "Matěj", "Matouš", "Matyáš", "Max", "Mikuláš", "Miloš", "Ondřej",
+    "Sergej", "Tadeáš", "Thomas", "Tomáš", "Williams", "Zajíc"
+  ],
+  "muzi_vkladne_e_el": [
+    "Havel", "Karel", "Pavel"
+  ],
+  "muzi_nevkladne_ek": [
+    "Alek", "Alexek", "Blek", "Cek", "Člověk", "Derek", "Drek", "Flek", "Grek", "Krek", "Olek",
+    "Rek", "Sek", "Smrek", "Špek", "Trek"
+  ],
+  "muzi_nevkladne_ec": [
+    "Bec", "Dec", "Gec", "Hec", "Klec", "Krec", "Pec", "Špec"
+  ],
+  "muzi_r_tvrde_vokativ_re": [
+    "Petr", "Alexandr", "Silvestr", "Dimitr"
+  ],
+  "muzi_el_dubleta_vokativ": [
+    "Daniel", "Gabriel", "Michael", "Marcel", "Rafael", "Samuel", "Emanuel",
+    "Izrael", "Nataniel", "Ariel", "Lionel"
+  ],
+  "tvarove_vyjimky_m": {
+    "Kozel": {
+      "pady": ["Kozel", "Kozla", "Kozlovi", "Kozla", "Kozle", "Kozlovi", "Kozlem"],
+      "varianty": {
+        "2": ["Kozla", "Kozela"],
+        "3": ["Kozlovi", "Kozelovi"],
+        "4": ["Kozla", "Kozela"],
+        "5": ["Kozle", "Kozele"],
+        "6": ["Kozlovi", "Kozelovi"],
+        "7": ["Kozlem", "Kozelem"]
+      },
+      "rodina": ["Kozlovi", "Kozelovi"],
+      "vzor": "pán (pohyblivé e)",
+      "jistota": "odhad",
+      "duvod": "rozhoduje zvyk v rodině (Kozla i Kozela)"
+    },
+    "Orel": {
+      "pady": ["Orel", "Orla", "Orlovi", "Orla", "Orle", "Orlovi", "Orlem"],
+      "varianty": {
+        "2": ["Orla", "Orela"],
+        "3": ["Orlovi", "Orelovi"],
+        "4": ["Orla", "Orela"],
+        "5": ["Orle", "Orele"],
+        "6": ["Orlovi", "Orelovi"],
+        "7": ["Orlem", "Orelem"]
+      },
+      "rodina": ["Orlovi", "Orelovi"],
+      "vzor": "pán (pohyblivé e)",
+      "jistota": "odhad",
+      "duvod": "rozhoduje zvyk v rodině (Orla i Orela)"
+    },
+    "Buben": {
+      "pady": ["Buben", "Bubna", "Bubnovi", "Bubna", "Bubne", "Bubnovi", "Bubnem"],
+      "varianty": {
+        "2": ["Bubna", "Bubena"],
+        "3": ["Bubnovi", "Bubenovi"],
+        "4": ["Bubna", "Bubena"],
+        "5": ["Bubne", "Bubene"],
+        "6": ["Bubnovi", "Bubenovi"],
+        "7": ["Bubnem", "Bubenem"]
+      },
+      "rodina": ["Bubnovi", "Bubenovi"],
+      "vzor": "pán (pohyblivé e)",
+      "jistota": "odhad",
+      "duvod": "rozhoduje zvyk v rodině (Bubna i Bubena)"
+    },
+    "Duben": {
+      "pady": ["Duben", "Dubna", "Dubnovi", "Dubna", "Dubne", "Dubnovi", "Dubnem"],
+      "varianty": {
+        "2": ["Dubna", "Dubena"],
+        "3": ["Dubnovi", "Dubenovi"],
+        "4": ["Dubna", "Dubena"],
+        "5": ["Dubne", "Dubene"],
+        "6": ["Dubnovi", "Dubenovi"],
+        "7": ["Dubnem", "Dubenem"]
+      },
+      "rodina": ["Dubnovi", "Dubenovi"],
+      "vzor": "pán (pohyblivé e)",
+      "jistota": "odhad",
+      "duvod": "rozhoduje zvyk v rodině (Dubna i Dubena)"
+    },
+    "Lev": {
+      "pady": ["Lev", "Lva", "Lvovi", "Lva", "Lve", "Lvovi", "Lvem"],
+      "varianty": {
+        "2": ["Lva", "Leva"],
+        "3": ["Lvovi", "Levovi"],
+        "4": ["Lva", "Leva"],
+        "5": ["Lve", "Leve"],
+        "6": ["Lvovi", "Levovi"],
+        "7": ["Lvem", "Levem"]
+      },
+      "rodina": ["Lvovi", "Levovi"],
+      "vzor": "pán (pohyblivé e)",
+      "jistota": "odhad",
+      "duvod": "rozhoduje zvyk v rodině (Lva i Leva)"
+    },
+    "Sršeň": {
+      "pady": ["Sršeň", "Sršně", "Sršňovi", "Sršně", "Sršni", "Sršňovi", "Sršněm"],
+      "varianty": {
+        "2": ["Sršně", "Sršeně"],
+        "3": ["Sršňovi", "Sršeňovi"],
+        "4": ["Sršně", "Sršeně"],
+        "5": ["Sršni", "Sršeni"],
+        "6": ["Sršňovi", "Sršeňovi"],
+        "7": ["Sršněm", "Sršeněm"]
+      },
+      "rodina": ["Sršňovi", "Sršeňovi"],
+      "vzor": "muž (pohyblivé e)",
+      "jistota": "odhad",
+      "duvod": "rozhoduje zvyk v rodině (Sršně i Sršeně)"
+    },
+    "Kůň": {
+      "pady": ["Kůň", "Koně", "Koňovi", "Koně", "Koni", "Koňovi", "Koněm"],
+      "varianty": {
+        "2": ["Koně", "Kůně"],
+        "3": ["Koňovi", "Kůňovi"],
+        "4": ["Koně", "Kůně"],
+        "5": ["Koni", "Kůni"],
+        "6": ["Koňovi", "Kůňovi"],
+        "7": ["Koněm", "Kůněm"]
+      },
+      "rodina": ["Koňovi", "Kůňovi"],
+      "vzor": "muž (ů se mění na o)",
+      "jistota": "odhad",
+      "duvod": "rozhoduje zvyk v rodině (Koně i Kůně)"
+    },
+    "Švec": {
+      "pady": ["Švec", "Ševce", "Ševcovi", "Ševce", "Ševče", "Ševcovi", "Ševcem"],
+      "varianty": {
+        "2": ["Ševce", "Švece"],
+        "3": ["Ševcovi", "Švecovi"],
+        "4": ["Ševce", "Švece"],
+        "5": ["Ševče", "Ševci", "Šveci"],
+        "6": ["Ševcovi", "Švecovi"],
+        "7": ["Ševcem", "Švecem"]
+      },
+      "rodina": ["Ševcovi", "Švecovi"],
+      "vzor": "muž (výjimka Švec)"
+    },
+    "Kadlec": {
+      "pady": ["Kadlec", "Kadlece", "Kadlecovi", "Kadlece", "Kadleci", "Kadlecovi", "Kadlecem"],
+      "varianty": {
+        "2": ["Kadlece", "Kadlce"],
+        "3": ["Kadlecovi", "Kadlcovi"],
+        "4": ["Kadlece", "Kadlce"],
+        "5": ["Kadleci", "Kadlče"],
+        "6": ["Kadlecovi", "Kadlcovi"],
+        "7": ["Kadlecem", "Kadlcem"]
+      },
+      "rodina": ["Kadlecovi", "Kadlcovi"],
+      "vzor": "muž (výjimka Kadlec)"
+    },
+    "Mikeš": {
+      "pady": ["Mikeš", "Mikeše", "Mikešovi", "Mikeše", "Mikeši", "Mikešovi", "Mikešem"],
+      "varianty": {
+        "2": ["Mikeše", "Mikše"],
+        "3": ["Mikešovi", "Mikšovi"],
+        "4": ["Mikeše", "Mikše"],
+        "5": ["Mikeši", "Mikši"],
+        "6": ["Mikešovi", "Mikšovi"],
+        "7": ["Mikešem", "Mikšem"]
+      },
+      "rodina": ["Mikešovi", "Mikšovi"],
+      "vzor": "muž (výjimka Mikeš)"
+    },
+    "Mráz": {
+      "pady": ["Mráz", "Mráze", "Mrázovi", "Mráze", "Mrázi", "Mrázovi", "Mrázem"],
+      "varianty": {
+        "2": ["Mráze", "Mráza"],
+        "4": ["Mráze", "Mráza"],
+        "5": ["Mrázi", "Mráze"]
+      },
+      "rodina": ["Mrázovi"],
+      "vzor": "muž/pán (výjimka Mráz)"
+    },
+    "Hus": {
+      "pady": ["Hus", "Husa", "Husovi", "Husa", "Huse", "Husovi", "Husem"],
+      "varianty": {},
+      "rodina": ["Husovi"],
+      "vzor": "pán (výjimka Hus)"
+    },
+    "Tolstoj": {
+      "pady": ["Tolstoj", "Tolstého", "Tolstému", "Tolstého", "Tolstoj", "Tolstém", "Tolstým"],
+      "varianty": {
+        "5": ["Tolstoj", "Tolstý"]
+      },
+      "rodina": ["Tolstí"],
+      "vzor": "mladý (ruské -oj)"
+    },
+    "Kos": {
+      "pady": ["Kos", "Kosa", "Kosovi", "Kosa", "Kose", "Kosovi", "Kosem"],
+      "varianty": {
+        "2": ["Kosa", "Kose"],
+        "4": ["Kosa", "Kose"],
+        "5": ["Kose", "Kosi"]
+      },
+      "rodina": ["Kosovi"],
+      "vzor": "pán/muž (výjimka Kos)"
+    },
+    "Richter": {
+      "pady": ["Richter", "Richtera", "Richterovi", "Richtera", "Richtere", "Richterovi", "Richterem"],
+      "varianty": {
+        "2": ["Richtera", "Richtra"],
+        "3": ["Richterovi", "Richtrovi"],
+        "4": ["Richtera", "Richtra"],
+        "5": ["Richtere", "Richtře"],
+        "6": ["Richterovi", "Richtrovi"],
+        "7": ["Richterem", "Richtrem"]
+      },
+      "rodina": ["Richterovi", "Richtrovi"],
+      "vzor": "pán (cizí -er)"
+    },
+    "Smith": {
+      "pady": ["Smith", "Smithe", "Smithovi", "Smithe", "Smithe", "Smithovi", "Smithem"],
+      "varianty": {
+        "2": ["Smithe", "Smitha"],
+        "4": ["Smithe", "Smitha"],
+        "5": ["Smithe", "Smithi"]
+      },
+      "rodina": ["Smithovi"],
+      "vzor": "pán/muž (anglické -th)"
+    },
+    "Schwarz": {
+      "pady": ["Schwarz", "Schwarze", "Schwarzovi", "Schwarze", "Schwarzi", "Schwarzovi", "Schwarzem"],
+      "varianty": {
+        "2": ["Schwarze", "Schwarza"],
+        "4": ["Schwarze", "Schwarza"],
+        "5": ["Schwarzi", "Schwarze"]
+      },
+      "rodina": ["Schwarzovi"],
+      "vzor": "muž/pán (německé -z)"
+    },
+    "Nagy": {
+      "pady": ["Nagy", "Nagye", "Nagyovi", "Nagye", "Nagyi", "Nagyovi", "Nagyem"],
+      "varianty": {
+        "2": ["Nagye", "Nagya"],
+        "4": ["Nagye", "Nagya"],
+        "5": ["Nagyi", "Nagye"]
+      },
+      "rodina": ["Nagyovi"],
+      "vzor": "muž (maďarské -gy)"
+    },
+    "White": {
+      "pady": ["White", "Whita", "Whitovi", "Whita", "White", "Whitovi", "Whitem"],
+      "varianty": {
+        "2": ["Whita", "Whitea"],
+        "3": ["Whitovi", "Whiteovi"],
+        "4": ["Whita", "Whitea"],
+        "6": ["Whitovi", "Whiteovi"],
+        "7": ["Whitem", "Whiteem"]
+      },
+      "rodina": ["Whitovi", "Whiteovi"],
+      "vzor": "pán (němé -e)"
+    },
+    "Mike": {
+      "pady": ["Mike", "Mika", "Mikovi", "Mika", "Miku", "Mikovi", "Mikem"],
+      "varianty": {
+        "5": ["Miku", "Mike"]
+      },
+      "rodina": ["Mikovi"],
+      "vzor": "pán (němé -e)"
+    },
+    "George": {
+      "pady": ["George", "George", "Georgeovi", "George", "Georgi", "Georgeovi", "Georgem"],
+      "varianty": {
+        "2": ["George", "Georgea"],
+        "4": ["George", "Georgea"],
+        "5": ["Georgi", "George"]
+      },
+      "rodina": ["Georgeovi"],
+      "vzor": "muž (cizí -ge)"
+    },
+    "Goethe": {
+      "pady": ["Goethe", "Goetha", "Goethovi", "Goetha", "Goethe", "Goethovi", "Goethem"],
+      "varianty": {
+        "2": ["Goetha", "Goetheho"],
+        "3": ["Goethovi", "Goethemu"],
+        "4": ["Goetha", "Goetheho"],
+        "6": ["Goethovi", "Goethem"]
+      },
+      "rodina": ["Goethovi", "Goetheovi"],
+      "vzor": "pán/jarní (cizí -e)"
+    },
+    "Dante": {
+      "pady": ["Dante", "Danta", "Dantovi", "Danta", "Dante", "Dantovi", "Dantem"],
+      "varianty": {
+        "2": ["Danta", "Danteho"],
+        "3": ["Dantovi", "Dantemu"],
+        "4": ["Danta", "Danteho"],
+        "6": ["Dantovi", "Dantem"]
+      },
+      "rodina": ["Dantovi"],
+      "vzor": "pán/jarní (cizí -e)"
+    },
+    "Otto": {
+      "pady": ["Otto", "Otta", "Ottovi", "Otta", "Otto", "Ottovi", "Ottem"],
+      "varianty": {
+        "2": ["Otta", "Otty"],
+        "4": ["Otta", "Ottu"],
+        "7": ["Ottem", "Ottou"]
+      },
+      "rodina": ["Ottovi"],
+      "vzor": "pán/předseda (výjimka Otto)"
+    },
+    "Szabó": {
+      "pady": ["Szabó", "Szabóa", "Szabóovi", "Szabóa", "Szabó", "Szabóovi", "Szabóem"],
+      "varianty": {},
+      "rodina": ["Szabóovi"],
+      "vzor": "pán (cizí -ó)"
+    },
+    "Saša": {
+      "pady": ["Saša", "Saši", "Sašovi", "Sašu", "Sašo", "Sašovi", "Sašou"],
+      "varianty": {
+        "2": ["Saši", "Sašy"]
+      },
+      "rodina": ["Sašovi"],
+      "vzor": "předseda (měkké -ša)"
+    },
+    "Bartoň": {
+      "pady": ["Bartoň", "Bartoně", "Bartoňovi", "Bartoně", "Bartoni", "Bartoňovi", "Bartoněm"],
+      "varianty": {},
+      "rodina": ["Bartoňovi"],
+      "vzor": "muž (-ň)"
+    },
+    "Krejčí": {
+      "pady": ["Krejčí", "Krejčího", "Krejčímu", "Krejčího", "Krejčí", "Krejčím", "Krejčím"],
+      "varianty": {},
+      "rodina": ["Krejčovi", "Krejčí"],
+      "vzor": "jarní (příjmení -í)"
+    },
+    "Kočí": {
+      "pady": ["Kočí", "Kočího", "Kočímu", "Kočího", "Kočí", "Kočím", "Kočím"],
+      "varianty": {},
+      "rodina": ["Kočovi", "Kočí"],
+      "vzor": "jarní (příjmení -í)"
+    }
+  },
+  "tvarove_vyjimky_f": {
+    "Dagmar": {
+      "pady": ["Dagmar", "Dagmar", "Dagmar", "Dagmar", "Dagmar", "Dagmar", "Dagmar"],
+      "varianty": {
+        "2": ["Dagmar", "Dagmary"],
+        "3": ["Dagmar", "Dagmaře"],
+        "4": ["Dagmar", "Dagmaru"],
+        "5": ["Dagmar", "Dagmaro"],
+        "6": ["Dagmar", "Dagmaře"],
+        "7": ["Dagmar", "Dagmarou"]
+      },
+      "vzor": "nesklonné/žena (výjimka Dagmar)"
+    },
+    "Soňa": {
+      "pady": ["Soňa", "Soni", "Soně", "Soňu", "Soňo", "Soně", "Soňou"],
+      "varianty": {
+        "3": ["Soně", "Soni"],
+        "6": ["Soně", "Soni"]
+      },
+      "vzor": "žena/růže (-ňa)"
+    },
+    "Táňa": {
+      "pady": ["Táňa", "Táni", "Táně", "Táňu", "Táňo", "Táně", "Táňou"],
+      "varianty": {
+        "3": ["Táně", "Táni"],
+        "6": ["Táně", "Táni"]
+      },
+      "vzor": "žena/růže (-ňa)"
+    },
+    "Saša": {
+      "pady": ["Saša", "Saši", "Saše", "Sašu", "Sašo", "Saše", "Sašou"],
+      "varianty": {
+        "2": ["Saši", "Sašy"],
+        "3": ["Saše", "Saši"],
+        "6": ["Saše", "Saši"]
+      },
+      "vzor": "žena/růže (-ša)"
+    },
+    "Mia": {
+      "pady": ["Mia", "Mii", "Mii", "Miu", "Mio", "Mii", "Miou"],
+      "varianty": {
+        "2": ["Mii", "Miy"]
+      },
+      "vzor": "žena/růže (-ia)"
+    },
+    "Mária": {
+      "pady": ["Mária", "Márie", "Márii", "Máriu", "Mário", "Márii", "Máriou"],
+      "varianty": {
+        "2": ["Márie", "Márii"],
+        "5": ["Mário", "Mária"]
+      },
+      "vzor": "růže/žena (slovenské -ia)"
+    },
+    "Krejčí": {
+      "pady": ["Krejčí", "Krejčí", "Krejčí", "Krejčí", "Krejčí", "Krejčí", "Krejčí"],
+      "varianty": {},
+      "rodina": ["Krejčovi", "Krejčí"],
+      "vzor": "jarní ž. (nesklonné -í)"
+    },
+    "Kočí": {
+      "pady": ["Kočí", "Kočí", "Kočí", "Kočí", "Kočí", "Kočí", "Kočí"],
+      "varianty": {},
+      "rodina": ["Kočovi", "Kočí"],
+      "vzor": "jarní ž. (nesklonné -í)"
+    }
+  },
+  "tituly_pred": [
+    "prof.", "doc.", "Ing. arch.", "Ing.", "MUDr.", "MDDr.", "MVDr.", "JUDr.",
+    "PhDr.", "RNDr.", "PharmDr.", "ThDr.", "ThLic.", "PaedDr.", "PhMr.",
+    "RSDr.", "RCDr.", "JCDr.", "ICDr.", "ThMgr.", "Mgr.", "MgA.", "Bc.", "BcA.", "Dr.",
+    "arm. gen.", "genpor.", "genmjr.", "brig. gen.", "gen.", "plk.", "gšt.", "pplk.", "mjr.", "kpt.", "npor.", "por.",
+    "ppor.", "nprap.", "prap.", "nrtm.", "rtm.", "nstržm.", "stržm.",
+    "ak. mal.", "ak. soch.", "ak. arch.", "dr. h. c."
+  ],
+  "tituly_za": [
+    "Ph.D.", "Th.D.", "DrSc.", "DSc.", "CSc.", "MBA", "MPA", "LL.M.", "MSc.",
+    "M.A.", "MHA", "DBA", "BBA", "ArtD.", "DiS.", "FESC", "FEBO", "dr. h. c.", "ml.", "st.",
+    "jr.", "sr."
+  ],
+  "tituly_osloveni": {
+    "prof.": {"priorita": 100, "M": "pane profesore", "F": "paní profesorko"},
+    "doc.": {"priorita": 90, "M": "pane docente", "F": "paní docentko"},
+    "DrSc.": {"priorita": 85, "M": "pane doktore", "F": "paní doktorko"},
+    "DSc.": {"priorita": 85, "M": "pane doktore", "F": "paní doktorko"},
+    "Ph.D.": {"priorita": 80, "M": "pane doktore", "F": "paní doktorko"},
+    "Th.D.": {"priorita": 80, "M": "pane doktore", "F": "paní doktorko"},
+    "CSc.": {"priorita": 75, "M": "pane doktore", "F": "paní doktorko"},
+    "MUDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "MDDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "MVDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "JUDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "PhDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "RNDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "PharmDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "ThDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "JCDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "ICDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "PaedDr.": {"priorita": 70, "M": "pane doktore", "F": "paní doktorko"},
+    "Dr.": {"priorita": 65, "M": "pane doktore", "F": "paní doktorko"},
+    "Ing. arch.": {"priorita": 55, "M": "pane architekte", "F": "paní architektko"},
+    "Ing.": {"priorita": 50, "M": "pane inženýre", "F": "paní inženýrko"},
+    "Mgr.": {"priorita": 40, "M": "pane magistře", "F": "paní magistro"},
+    "MgA.": {"priorita": 40, "M": "pane magistře", "F": "paní magistro"},
+    "ThMgr.": {"priorita": 40, "M": "pane magistře", "F": "paní magistro"},
+    "Bc.": {"priorita": 20, "M": "pane bakaláři", "F": "paní bakalářko"},
+    "BcA.": {"priorita": 20, "M": "pane bakaláři", "F": "paní bakalářko"}
+  }
+}

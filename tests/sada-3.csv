@@ -1,0 +1,183 @@
+kategorie,typ,pohlavi,jmeno,p1,p2,p3,p4,p5,p6,p7,rodina,zdroj_overeni
+česká mužská příjmení,prijmeni,M,Adámek,Adámek,Adámka,Adámkovi|Adámku,Adámka,Adámku,Adámkovi,Adámkem,Adámkovi,skloňování -ek
+česká mužská příjmení,prijmeni,M,Ambrož,Ambrož,Ambrože,Ambrožovi|Ambrožu,Ambrože,Ambroži,Ambrožovi,Ambrožem,Ambrožovi,mužská životná jména
+česká mužská příjmení,prijmeni,M,Anděl,Anděl,Anděla,Andělovi|Andělu,Anděla,Anděli|Anděle,Andělovi,Andělem,Andělovi,skloňování -el
+česká mužská příjmení,prijmeni,M,Arnošt,Arnošt,Arnošta,Arnoštovi,Arnošta,Arnošte,Arnoštovi,Arnoštem,Arnoštovi,životná jména
+česká mužská příjmení,prijmeni,M,Beranec,Beranec,Berance,Berancovi,Berance,Beranče|Beranci,Berancovi,Berancem,Berancovi,skloňování -ec
+česká mužská příjmení,prijmeni,M,Beraník,Beraník,Beraníka,Beraníkovi,Beraníka,Beraníku,Beraníkovi,Beraníkem,Beraníkovi,životná jména
+česká mužská příjmení,prijmeni,M,Beranů,Beranů,Beranů,Beranů,Beranů,Beranů,Beranů,Beranů,Beranů|Beranovi,nesklonné příjmení na -ů
+česká mužská příjmení,prijmeni,M,Blahník,Blahník,Blahníka,Blahníkovi,Blahníka,Blahníku,Blahníkovi,Blahníkem,Blahníkovi,mužská životná jména
+česká mužská příjmení,prijmeni,M,Blázek,Blázek,Blázka,Blázkovi,Blázka,Blázku,Blázkovi,Blázkem,Blázkovi,krácení -ek
+česká mužská příjmení,prijmeni,M,Bořil,Bořil,Bořila,Bořilovi,Bořila,Bořile,Bořilovi,Bořilem,Bořilovi,mužská životná jména
+česká mužská příjmení,prijmeni,M,Brůžek,Brůžek,Brůžka,Brůžkovi,Brůžka,Brůžku,Brůžkovi,Brůžkem,Brůžkovi,krácení -ek
+česká mužská příjmení,prijmeni,M,Cihlář,Cihlář,Cihláře,Cihlářovi,Cihláře,Cihláři,Cihlářovi,Cihlářem,Cihlářovi,životná jména
+česká mužská příjmení,prijmeni,M,Čermáků,Čermáků,Čermáků,Čermáků,Čermáků,Čermáků,Čermáků,Čermáků,Čermáků|Čermákovi,nesklonné -ů
+česká mužská příjmení,prijmeni,M,Čížek,Čížek,Čížka,Čížkovi,Čížka,Čížku,Čížkovi,Čížkem,Čížkovi,krácení -ek
+česká mužská příjmení,prijmeni,M,Daňhel,Daňhel,Daňhela,Daňhelovi,Daňhela,Daňhele,Daňhelovi,Daňhelem,Daňhelovi,mužská životná jména
+česká mužská příjmení,prijmeni,M,Dráb,Dráb,Drába,Drábovi,Drába,Drábe,Drábovi,Drábem,Drábovi,životná jména
+česká mužská příjmení,prijmeni,M,Drnovský,Drnovský,Drnovského,Drnovskému,Drnovského,Drnovský,Drnovském,Drnovským,Drnovští,adjektivní příjmení
+česká mužská příjmení,prijmeni,M,Dub,Dub,Duba,Dubovi,Duba,Dube,Dubovi,Dubem,Dubovi,životná jména
+česká mužská příjmení,prijmeni,M,Dušín,Dušín,Dušína,Dušínovi,Dušína,Dušíne,Dušínovi,Dušínem,Dušínovi,životná jména
+česká mužská příjmení,prijmeni,M,Ferenc,Ferenc,Ference,Ferencovi,Ference,Ferenci,Ferencovi,Ferencem,Ferencovi,skloňování -ec
+česká mužská příjmení,prijmeni,M,Fojt,Fojt,Fojta,Fojtovi,Fojta,Fojte,Fojtovi,Fojtem,Fojtovi,životná jména
+česká mužská příjmení,prijmeni,M,Formánek,Formánek,Formánka,Formánkovi,Formánka,Formánku,Formánkovi,Formánkem,Formánkovi,krácení -ek
+česká mužská příjmení,prijmeni,M,Frýba,Frýba,Frýby,Frýbovi,Frýbu,Frýbo,Frýbovi,Frýbou,Frýbovi,vzor předseda
+česká mužská příjmení,prijmeni,M,Gajer,Gajer,Gajera,Gajerovi,Gajera,Gajere,Gajerovi,Gajerem,Gajerovi,mužská životná jména
+česká mužská příjmení,prijmeni,M,Hála,Hála,Hály,Hálovi,Hálu,Hálo,Hálovi,Hálou,Hálovi,vzor předseda
+česká mužská příjmení,prijmeni,M,Havran,Havran,Havrana,Havranovi,Havrana,Havrane,Havranovi,Havranem,Havranovi,životná jména
+česká mužská příjmení,prijmeni,M,Holý,Holý,Holého,Holému,Holého,Holý,Holém,Holým,Holí,adjektivní příjmení
+česká mužská příjmení,prijmeni,M,Hrabec,Hrabec,Hrabce,Hrabcovi|Hrabci,Hrabce,Hrabče|Hrabci,Hrabcovi|Hrabci,Hrabcem,Hrabcovi,skloňování -ec
+česká mužská příjmení,prijmeni,M,Hrušínský,Hrušínský,Hrušínského,Hrušínskému,Hrušínského,Hrušínský,Hrušínském,Hrušínským,Hrušínští,adjektivní příjmení
+česká mužská příjmení,prijmeni,M,Jedlička,Jedlička,Jedličky,Jedličkovi,Jedličku,Jedličko,Jedličkovi,Jedličkou,Jedličkovi,vzor předseda
+česká mužská příjmení,prijmeni,M,Kadeř,Kadeř,Kadeře,Kadeřovi,Kadeře,Kadeři,Kadeřovi,Kadeřem,Kadeřovi,životná jména
+česká mužská příjmení,prijmeni,M,Kamenec,Kamenec,Kamence,Kamencovi,Kamence,Kamenče,Kamencovi,Kamencem,Kamencovi,skloňování -ec
+česká mužská příjmení,prijmeni,M,Kapr,Kapr,Kapra,Kaprovi,Kapra,Kapře,Kaprovi,Kaprem,Kaprovi,jednoslabičné jméno
+česká mužská příjmení,prijmeni,M,Karásek,Karásek,Karáska,Karáskovi,Karáska,Karásku,Karáskovi,Karáskem,Karáskovi,krácení -ek
+česká mužská příjmení,prijmeni,M,Kejř,Kejř,Kejře,Kejřovi,Kejře,Kejři,Kejřovi,Kejřem,Kejřovi,životná jména
+česká mužská příjmení,prijmeni,M,Kopeček,Kopeček,Kopečka,Kopečkovi,Kopečka,Kopečku,Kopečkovi,Kopečkem,Kopečkovi,krácení -ek
+česká mužská příjmení,prijmeni,M,Korec,Korec,Korce,Korcovi,Korce,Korče|Korci,Korcovi,Korcem,Korcovi,skloňování -ec
+česká mužská příjmení,prijmeni,M,Kotouč,Kotouč,Kotouče,Kotoučovi,Kotouče,Kotouči,Kotoučovi,Kotoučem,Kotoučovi,životná jména
+česká mužská příjmení,prijmeni,M,Koubal,Koubal,Koubala,Koubalovi,Koubala,Koubale,Koubalovi,Koubalem,Koubalovi,skloňování -l
+česká mužská příjmení,prijmeni,M,Koutný,Koutný,Koutného,Koutnému,Koutného,Koutný,Koutném,Koutným,Koutní,adjektivní příjmení
+česká mužská příjmení,prijmeni,M,Kubů,Kubů,Kubů,Kubů,Kubů,Kubů,Kubů,Kubů,Kubů|Kubovi,nesklonné -ů
+česká mužská příjmení,prijmeni,M,Kudrna,Kudrna,Kudrny,Kudrnovi,Kudrnu,Kudrno,Kudrnovi,Kudrnou,Kudrnovi,vzor předseda
+česká mužská příjmení,prijmeni,M,Kunc,Kunc,Kunce,Kuncovi,Kunce,Kunci,Kuncovi,Kuncem,Kuncovi,životná jména
+česká mužská příjmení,prijmeni,M,Kůrka,Kůrka,Kůrky,Kůrkovi,Kůrku,Kůrko,Kůrkovi,Kůrkou,Kůrkovi,vzor předseda
+česká mužská příjmení,prijmeni,M,Landa,Landa,Landy,Landovi,Landu,Lando,Landovi,Landou,Landovi,vzor předseda
+česká mužská příjmení,prijmeni,M,Louka,Louka,Louky,Loukovi,Louku,Louko,Loukovi,Loukou,Loukovi,vzor předseda
+česká mužská příjmení,prijmeni,M,Maňas,Maňas,Maňase,Maňasovi,Maňase,Maňasi,Maňasovi,Maňasem,Maňasovi,životná jména
+česká mužská příjmení,prijmeni,M,Marec,Marec,Marce,Marcovi,Marce,Marče,Marcovi,Marcem,Marcovi,skloňování -ec
+česká mužská příjmení,prijmeni,M,Mrkvička,Mrkvička,Mrkvičky,Mrkvičkovi,Mrkvičku,Mrkvičko,Mrkvičkovi,Mrkvičkou,Mrkvičkovi,vzor předseda
+česká mužská příjmení,prijmeni,M,Nečas,Nečas,Nečase,Nečasovi,Nečase,Nečasi,Nečasovi,Nečasem,Nečasovi,životná jména
+česká mužská příjmení,prijmeni,M,Nedvěd,Nedvěd,Nedvěda,Nedvědovi,Nedvěda,Nedvěde,Nedvědovi,Nedvědem,Nedvědovi,životná jména
+česká mužská příjmení,prijmeni,M,Novosad,Novosad,Novosada,Novosadovi,Novosada,Novosade,Novosadovi,Novosadem,Novosadovi,životná jména
+česká mužská příjmení,prijmeni,M,Obr,Obr,Obra,Obrovi,Obra,Obře,Obrovi,Obrem,Obrovi,jednoslabičné jméno
+česká ženská příjmení,prijmeni,F,Adámková,Adámková,Adámkové,Adámkové,Adámkovou,Adámková,Adámkové,Adámkovou,Adámkovi,ženské přechýlené příjmení
+česká ženská příjmení,prijmeni,F,Ambrožová,Ambrožová,Ambrožové,Ambrožové,Ambrožovou,Ambrožová,Ambrožové,Ambrožovou,Ambrožovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Andělová,Andělová,Andělové,Andělové,Andělovou,Andělová,Andělové,Andělovou,Andělovi,ženské přechýlené příjmení
+česká ženská příjmení,prijmeni,F,Bořilová,Bořilová,Bořilové,Bořilové,Bořilovou,Bořilová,Bořilové,Bořilovou,Bořilovi,ženské přechýlené příjmení
+česká ženská příjmení,prijmeni,F,Brůžková,Brůžková,Brůžkové,Brůžkové,Brůžkovou,Brůžková,Brůžkové,Brůžkovou,Brůžkovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Cihlářová,Cihlářová,Cihlářové,Cihlářové,Cihlářovou,Cihlářová,Cihlářové,Cihlářovou,Cihlářovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Čížková,Čížková,Čížkové,Čížkové,Čížkovou,Čížková,Čížkové,Čížkovou,Čížkovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Daňhelová,Daňhelová,Daňhelové,Daňhelové,Daňhelovou,Daňhelová,Daňhelové,Daňhelovou,Daňhelovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Drábová,Drábová,Drábové,Drábové,Drábovou,Drábová,Drábové,Drábovou,Drábovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Formánková,Formánková,Formánkové,Formánkové,Formánkovou,Formánková,Formánkové,Formánkovou,Formánkovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Frýbová,Frýbová,Frýbové,Frýbové,Frýbovou,Frýbová,Frýbové,Frýbovou,Frýbovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Gajerová,Gajerová,Gajerové,Gajerové,Gajerovou,Gajerová,Gajerové,Gajerovou,Gajerovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Hálová,Hálová,Hálové,Hálové,Hálovou,Hálová,Hálové,Hálovou,Hálovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Havranová,Havranová,Havranové,Havranové,Havranovou,Havranová,Havranové,Havranovou,Havranovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Holá,Holá,Holé,Holé,Holou,Holá,Holé,Holou,Holí,přechylování adjektivních příjmení
+česká ženská příjmení,prijmeni,F,Hrabicová,Hrabicová,Hrabicové,Hrabicové,Hrabicovou,Hrabicová,Hrabicové,Hrabicovou,Hrabicovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Jedličková,Jedličková,Jedličkové,Jedličkové,Jedličkovou,Jedličková,Jedličkové,Jedličkovou,Jedličkovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Kuncová,Kuncová,Kuncové,Kuncové,Kuncovou,Kuncová,Kuncové,Kuncovou,Kuncovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Kůrková,Kůrková,Kůrkové,Kůrkové,Kůrkovou,Kůrková,Kůrkové,Kůrkovou,Kůrkovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Landová,Landová,Landové,Landové,Landovou,Landová,Landové,Landovou,Landovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Louková,Louková,Loukové,Loukové,Loukovou,Louková,Loukové,Loukovou,Loukovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Maňasová,Maňasová,Maňasové,Maňasové,Maňasovou,Maňasová,Maňasové,Maňasovou,Maňasovi,ženská přechýlená příjmení
+česká ženská příjmení,prijmeni,F,Marecová,Marecová,Marecové,Marecové,Marecovou,Marecová,Marecové,Marecovou,Marecovi,ženská přechýlená příjmení
+česká nepřechýlená,prijmeni,F,Arató,Arató,Arató,Arató,Arató,Arató,Arató,Arató,,příjmení žen zakončená samohláskou
+česká nepřechýlená,prijmeni,F,Dráb,Dráb,Dráb,Dráb,Dráb,Dráb,Dráb,Dráb,,nepřechýlené ženské příjmení
+česká nepřechýlená,prijmeni,F,Kapr,Kapr,Kapr,Kapr,Kapr,Kapr,Kapr,Kapr,,nepřechýlené ženské příjmení
+česká nepřechýlená,prijmeni,F,Koutná,Koutná,Koutné,Koutné,Koutnou,Koutná,Koutné,Koutnou,Koutní,adjektivní příjmení
+česká nepřechýlená,prijmeni,F,Landa,Landa,Landy|Landa,Landě|Landa,Landu|Landa,Lando|Landa,Landě|Landa,Landou|Landa,Landovi,nepřechýlené příjmení
+česká nepřechýlená,prijmeni,F,Maňas,Maňas,Maňas,Maňas,Maňas,Maňas,Maňas,Maňas,,nepřechýlené ženské příjmení
+česká nepřechýlená,prijmeni,F,Novosad,Novosad,Novosad,Novosad,Novosad,Novosad,Novosad,Novosad,,nepřechýlené ženské příjmení
+česká nepřechýlená,prijmeni,F,Obr,Obr,Obr,Obr,Obr,Obr,Obr,Obr,,nepřechýlené ženské příjmení
+česká nepřechýlená,prijmeni,F,Skácel,Skácel,Skácel,Skácel,Skácel,Skácel,Skácel,Skácel,Skácelovi,ženské příjmení mužského typu je nesklonné
+česká nepřechýlená,prijmeni,F,Šafář,Šafář,Šafář,Šafář,Šafář,Šafář,Šafář,Šafář,,nepřechýlené ženské příjmení
+slovenská příjmení,prijmeni,M,Benkovič,Benkovič,Benkoviče,Benkovičovi,Benkoviče,Benkoviči,Benkovičovi,Benkovičem,Benkovičovi,životná jména
+slovenská příjmení,prijmeni,M,Blaha,Blaha,Blahy,Blahovi,Blahu,Blaho,Blahovi,Blahou,Blahovi,vzor předseda
+slovenská příjmení,prijmeni,M,Čierny,Čierny,Čierného|Čierneho,Čiernému|Čiernemu,Čierného|Čierneho,Čierny|Čierný,Čierném|Čiernom,Čierným|Čiernym,Čierní|Čierni,adjektivní příjmení
+slovenská příjmení,prijmeni,M,Danko,Danko,Danka,Dankovi,Danka,Danko,Dankovi,Dankem,Dankovi,vzor předseda
+slovenská příjmení,prijmeni,M,Ďurica,Ďurica,Ďurici,Ďuricovi,Ďuricu,Ďurico,Ďuricovi,Ďuricou,Ďuricovi,vzor předseda
+slovenská příjmení,prijmeni,M,Gajdo,Gajdo,Gajda,Gajdovi,Gajda,Gajdo,Gajdovi,Gajdem,Gajdovi,životná jména
+slovenská příjmení,prijmeni,M,Hlina,Hlina,Hliny,Hlinovi,Hlinu,Hlino,Hlinovi,Hlinou,Hlinovi,vzor předseda
+slovenská příjmení,prijmeni,M,Janiga,Janiga,Janigy,Janigovi,Janigu,Janigo,Janigovi,Janigou,Janigovi,vzor předseda
+slovenská příjmení,prijmeni,M,Kováčik,Kováčik,Kováčika,Kováčikovi,Kováčika,Kováčiku,Kováčikovi,Kováčikem,Kováčikovi,životná jména
+slovenská příjmení,prijmeni,M,Krupa,Krupa,Krupy,Krupovi,Krupu,Krupo,Krupovi,Krupou,Krupovi,vzor předseda
+slovenská příjmení,prijmeni,M,Lipták,Lipták,Liptáka,Liptákovi,Liptáka,Liptáku,Liptákovi,Liptákem,Liptákovi,životná jména
+slovenská příjmení,prijmeni,M,Majerčák,Majerčák,Majerčáka,Majerčákovi,Majerčáka,Majerčáku,Majerčákovi,Majerčákem,Majerčákovi,životná jména
+slovenská příjmení,prijmeni,M,Ondruš,Ondruš,Ondruše,Ondrušovi,Ondruše,Ondruši,Ondrušovi,Ondrušem,Ondrušovi,životná jména
+slovenská příjmení,prijmeni,M,Paľo,Paľo,Paľa,Paľovi,Paľa,Paľo,Paľovi,Paľem,Paľovi,vzor předseda
+slovenská příjmení,prijmeni,M,Rybár,Rybár,Rybára,Rybárovi,Rybára,Rybáre,Rybárovi,Rybárem,Rybárovi,životná jména
+slovenská příjmení,prijmeni,M,Škultéty,Škultéty,Škultétyho,Škultétymu,Škultétyho,Škultéty,Škultétym,Škultétym,Škultétyovi,nesklonné cizí jméno na -y
+slovenská příjmení,prijmeni,M,Štofko,Štofko,Štofka,Štofkovi,Štofka,Štofko,Štofkovi,Štofkem,Štofkovi,vzor předseda
+slovenská příjmení,prijmeni,M,Tkáč,Tkáč,Tkáče,Tkáčovi,Tkáče,Tkáči,Tkáčovi,Tkáčem,Tkáčovi,životná jména
+slovenská příjmení,prijmeni,M,Valach,Valach,Valacha,Valachovi,Valacha,Valachu,Valachovi,Valachem,Valachovi,životná jména
+slovenská příjmení,prijmeni,M,Záhorák,Záhorák,Záhoráka,Záhorákovi,Záhoráka,Záhoráku,Záhorákovi,Záhorákem,Záhorákovi,životná jména
+ukrajinská a ruská,prijmeni,M,Avdějev,Avdějev,Avdějeva,Avdějevovi,Avdějeva,Avdějeve,Avdějevovi,Avdějevem,Avdějevovi,cizí mužská příjmení
+ukrajinská a ruská,prijmeni,M,Bondar,Bondar,Bondara,Bondarovi,Bondara,Bondare,Bondarovi,Bondarem,Bondarovi,životná jména
+ukrajinská a ruská,prijmeni,M,Danylenko,Danylenko,Danylenka,Danylenkovi,Danylenka,Danylenko,Danylenkovi,Danylenkem,Danylenkovi,slovanská jména na -ko
+ukrajinská a ruská,prijmeni,M,Dorošenko,Dorošenko,Dorošenka,Dorošenkovi,Dorošenka,Dorošenko,Dorošenkovi,Dorošenkem,Dorošenkovi,slovanská jména na -ko
+ukrajinská a ruská,prijmeni,M,Fedorenko,Fedorenko,Fedorenka,Fedorenkovi,Fedorenka,Fedorenko,Fedorenkovi,Fedorenkem,Fedorenkovi,slovanská jména na -ko
+ukrajinská a ruská,prijmeni,M,Hrycenko,Hrycenko,Hrycenka,Hrycenkovi,Hrycenka,Hrycenko,Hrycenkovi,Hrycenkem,Hrycenkovi,slovanská jména na -ko
+ukrajinská a ruská,prijmeni,M,Isajev,Isajev,Isajeva,Isajevovi,Isajeva,Isajeve,Isajevovi,Isajevem,Isajevovi,cizí mužská příjmení
+ukrajinská a ruská,prijmeni,M,Kravčenko,Kravčenko,Kravčenka,Kravčenkovi,Kravčenka,Kravčenko,Kravčenkovi,Kravčenkem,Kravčenkovi,slovanská jména na -ko
+ukrajinská a ruská,prijmeni,M,Kuzněcov,Kuzněcov,Kuzněcova,Kuzněcovovi,Kuzněcova,Kuzněcove,Kuzněcovovi,Kuzněcovem,Kuzněcovovi,ruská příjmení
+ukrajinská a ruská,prijmeni,M,Markov,Markov,Markova,Markovovi,Markova,Markove,Markovovi,Markovem,Markovovi,ruská příjmení
+ukrajinská a ruská,prijmeni,M,Melnyčenko,Melnyčenko,Melnyčenka,Melnyčenkovi,Melnyčenka,Melnyčenko,Melnyčenkovi,Melnyčenkem,Melnyčenkovi,slovanská jména na -ko
+ukrajinská a ruská,prijmeni,M,Petrenko,Petrenko,Petrenka,Petrenkovi,Petrenka,Petrenko,Petrenkovi,Petrenkem,Petrenkovi,slovanská jména na -ko
+ukrajinská a ruská,prijmeni,M,Radčenko,Radčenko,Radčenka,Radčenkovi,Radčenka,Radčenko,Radčenkovi,Radčenkem,Radčenkovi,slovanská jména na -ko
+ukrajinská a ruská,prijmeni,M,Savenko,Savenko,Savenka,Savenkovi,Savenka,Savenko,Savenkovi,Savenkem,Savenkovi,slovanská jména na -ko
+ukrajinská a ruská,prijmeni,M,Smirnov,Smirnov,Smirnova,Smirnovovi,Smirnova,Smirnove,Smirnovovi,Smirnovem,Smirnovovi,ruská příjmení
+ukrajinská a ruská,prijmeni,M,Volkov,Volkov,Volkova,Volkovovi,Volkova,Volkove,Volkovovi,Volkovem,Volkovovi,ruská příjmení
+ukrajinská a ruská,prijmeni,M,Zacharov,Zacharov,Zacharova,Zacharovovi,Zacharova,Zacharove,Zacharovovi,Zacharovem,Zacharovovi,ruská příjmení
+ukrajinská a ruská,prijmeni,M,Zajcev,Zajcev,Zajceva,Zajcevovi,Zajceva,Zajceve,Zajcevovi,Zajcevem,Zajcevovi,ruská příjmení
+vietnamská příjmení,prijmeni,M,Dao,Dao,Daoa|Dao,Daoovi|Dao,Daoa|Dao,Dao,Daoovi|Dao,Daoem|Dao,Daoovi|Dao,nepřechýlené cizí příjmení
+vietnamská příjmení,prijmeni,M,Dinh,Dinh,Dinha,Dinhovi,Dinha,Dinh|Dinhu,Dinhovi,Dinhem,Dinhovi,adaptace mužského jména
+vietnamská příjmení,prijmeni,M,Do,Do,Do,Do,Do,Do,Do,Do,Do,nesklonné cizí jméno
+vietnamská příjmení,prijmeni,M,Duong,Duong,Duonga,Duongovi,Duonga,Duongu,Duongovi,Duongem,Duongovi,cizí mužská jména
+vietnamská příjmení,prijmeni,M,Ho,Ho,Ho,Ho,Ho,Ho,Ho,Ho,Ho,nesklonné cizí jméno
+vietnamská příjmení,prijmeni,M,Huynh,Huynh,Huynha,Huynhovi,Huynha,Huynhu,Huynhovi,Huynhem,Huynhovi,cizí mužská jména
+vietnamská příjmení,prijmeni,M,Le,Le,Leho,Leovi,Leho,Le,Leovi,Leem,Leovi,skloňování zakončení samohláskou
+vietnamská příjmení,prijmeni,M,Luong,Luong,Luonga,Luongovi,Luonga,Luongu,Luongovi,Luongem,Luongovi,cizí mužská jména
+vietnamská příjmení,prijmeni,M,Phan,Phan,Phana,Phanovi,Phana,Phane,Phanovi,Phanem,Phanovi,životná jména
+vietnamská příjmení,prijmeni,M,Quach,Quach,Quacha,Quachovi,Quacha,Quachu,Quachovi,Quachem,Quachovi,cizí mužská jména
+vietnamská příjmení,prijmeni,M,Ta,Ta,Ta,Ta,Ta,Ta,Ta,Ta,Ta,nesklonné cizí jméno
+vietnamská příjmení,prijmeni,M,Thai,Thai,Thaie,Thaiovi,Thaie,Thai,Thaiovi,Thaiem,Thaiovi,cizí jméno zakončené samohláskou
+vietnamská příjmení,prijmeni,M,Truong,Truong,Truonga,Truongovi,Truonga,Truongu,Truongovi,Truongem,Truongovi,cizí mužská jména
+vietnamská příjmení,prijmeni,M,Viet,Viet,Vieta,Vietovi,Vieta,Viete,Vietovi,Vietem,Vietovi,životná jména
+vietnamská příjmení,prijmeni,M,Vu,Vu,Vu,Vu,Vu,Vu,Vu,Vu,Vu,nesklonné cizí jméno
+jiná cizí příjmení,prijmeni,M,Bach,Bach,Bacha,Bachovi,Bacha,Bachu,Bachovi,Bachem,Bachovi,německé příjmení
+jiná cizí příjmení,prijmeni,M,Bartoszewski,Bartoszewski,Bartoszewského,Bartoszewskému,Bartoszewského,Bartoszewski,Bartoszewském,Bartoszewským,Bartoszewští,polské adjektivní příjmení
+jiná cizí příjmení,prijmeni,M,Chmiel,Chmiel,Chmiela,Chmielovi,Chmiela,Chmiele,Chmielovi,Chmielem,Chmielovi,polské příjmení
+jiná cizí příjmení,prijmeni,M,Debreczeni,Debreczeni,Debreczeniho,Debreczenimu,Debreczeniho,Debreczeni,Debreczenim,Debreczenim,Debreczeniovi,maďarské příjmení
+jiná cizí příjmení,prijmeni,M,Grimm,Grimm,Grimma,Grimmovi,Grimma,Grimme,Grimmovi,Grimmem,Grimmovi,německé příjmení
+jiná cizí příjmení,prijmeni,M,Kowalczyk,Kowalczyk,Kowalczyka,Kowalczykovi,Kowalczyka,Kowalczyku,Kowalczykovi,Kowalczykem,Kowalczykovi,polské příjmení
+jiná cizí příjmení,prijmeni,M,Lefèvre,Lefèvre,Lefèvra|Lefèvreho,Lefèvrovi,Lefèvra|Lefèvreho,Lefèvre,Lefèvrovi,Lefèvrem,Lefèvrovi,francouzské příjmení
+jiná cizí příjmení,prijmeni,M,Maciejewski,Maciejewski,Maciejewského,Maciejewskému,Maciejewského,Maciejewski,Maciejewském,Maciejewským,Maciejewští,polské příjmení
+jiná cizí příjmení,prijmeni,M,Márton,Márton,Mártona,Mártonovi,Mártona,Mártone,Mártonovi,Mártonem,Mártonovi,maďarské příjmení
+jiná cizí příjmení,prijmeni,M,Nowicki,Nowicki,Nowického,Nowickému,Nowického,Nowicki,Nowickém,Nowickým,Nowičtí,polské adjektivní příjmení
+jiná cizí příjmení,prijmeni,M,Schumacher,Schumacher,Schumachera,Schumacherovi,Schumachera,Schumachere,Schumacherovi,Schumacherem,Schumacherovi,německé příjmení
+jiná cizí příjmení,prijmeni,M,Stein,Stein,Steina,Steinovi,Steina,Steine,Steinovi,Steinem,Steinovi,německé příjmení
+jiná cizí příjmení,prijmeni,M,Turner,Turner,Turnera,Turnerovi,Turnera,Turnere,Turnerovi,Turnerem,Turnerovi,anglické příjmení
+jiná cizí příjmení,prijmeni,M,Vandenberg,Vandenberg,Vandenberga,Vandenbergovi,Vandenberga,Vandenbergu,Vandenbergovi,Vandenbergem,Vandenbergovi,německé příjmení
+jiná cizí příjmení,prijmeni,M,Wojciechowski,Wojciechowski,Wojciechowského,Wojciechowskému,Wojciechowského,Wojciechowski,Wojciechowském,Wojciechowským,Wojciechowští,polské příjmení
+dvojitá příjmení,prijmeni,M,Adámek-Kunc,Adámek-Kunc,Adámka-Kunce,Adámkovi-Kuncovi,Adámka-Kunce,Adámku-Kunci,Adámkovi-Kuncovi,Adámkem-Kuncem,Adámkovi-Kuncovi,skloňování obou složek
+dvojitá příjmení,prijmeni,F,Holá-Landová,Holá-Landová,Holé-Landové,Holé-Landové,Holou-Landovou,Holá-Landová,Holé-Landové,Holou-Landovou,Holí-Landovi,skloňování obou složek
+dvojitá příjmení,prijmeni,M,Kunc-Louka,Kunc-Louka,Kunce-Louky,Kuncovi-Loukovi,Kunce-Louku,Kunci-Louko,Kuncovi-Loukovi,Kuncem-Loukou,Kuncovi-Loukovi,skloňování obou složek
+dvojitá příjmení,prijmeni,F,Maňasová-Kůrková,Maňasová-Kůrková,Maňasové-Kůrkové,Maňasové-Kůrkové,Maňasovou-Kůrkovou,Maňasová-Kůrková,Maňasové-Kůrkové,Maňasovou-Kůrkovou,Maňasovi-Kůrkovi,skloňování obou složek
+dvojitá příjmení,prijmeni,M,Mrkvička-Obr,Mrkvička-Obr,Mrkvičky-Obra,Mrkvičkovi-Obrovi,Mrkvičku-Obra,Mrkvičko-Obře,Mrkvičkovi-Obrovi,Mrkvičkou-Obrem,Mrkvičkovi-Obrovi,skloňování obou složek
+dvojitá příjmení,prijmeni,F,Nečasová-Gajerová,Nečasová-Gajerová,Nečasové-Gajerové,Nečasové-Gajerové,Nečasovou-Gajerovou,Nečasová-Gajerová,Nečasové-Gajerové,Nečasovou-Gajerovou,Nečasovi-Gajerovi,skloňování obou složek
+dvojitá příjmení,prijmeni,M,Paľo-Valach,Paľo-Valach,Paľa-Valacha,Paľovi-Valachovi,Paľa-Valacha,Paľo-Valachu,Paľovi-Valachovi,Paľem-Valachem,Paľovi-Valachovi,skloňování obou složek
+dvojitá příjmení,prijmeni,F,Petrenko-Bondar,Petrenko-Bondar,Petrenko-Bondar,Petrenko-Bondar,Petrenko-Bondar,Petrenko-Bondar,Petrenko-Bondar,Petrenko-Bondar,,nesklonné ženské příjmení
+dvojitá příjmení,prijmeni,M,Stein-Kapr,Stein-Kapr,Steina-Kapra,Steinovi-Kaprovi,Steina-Kapra,Steine-Kapře,Steinovi-Kaprovi,Steinem-Kaprem,Steinovi-Kaprovi,skloňování obou složek
+dvojitá příjmení,prijmeni,F,Turner-Vandenberg,Turner-Vandenberg,Turner-Vandenberg,Turner-Vandenberg,Turner-Vandenberg,Turner-Vandenberg,Turner-Vandenberg,Turner-Vandenberg,Turnerovi-Vandenbergovi,skloňování obou složek
+křestní jména,krestni,M,Branislav,Branislav,Branislava,Branislavovi,Branislava,Branislave,Branislavovi,Branislavem,,vzor pán
+křestní jména,krestni,F,Božena,Božena,Boženy,Boženě,Boženu,Boženo,Boženě,Boženou,,vzor žena
+křestní jména,krestni,M,Ctirad,Ctirad,Ctirada,Ctiradovi,Ctirada,Ctirade,Ctiradovi,Ctiradem,,vzor pán
+křestní jména,krestni,F,Drahomíra,Drahomíra,Drahomíry,Drahomíře,Drahomíru,Drahomíro,Drahomíře,Drahomírou,,vzor žena
+křestní jména,krestni,M,Ernesto,Ernesto,Ernesta,Ernestovi,Ernesta,Ernesto,Ernestovi,Ernestem,,vzor pán
+křestní jména,krestni,F,Frída,Frída,Frídy,Frídě,Frídu,Frído,Frídě,Frídou,,vzor žena
+křestní jména,krestni,M,Gustav,Gustav,Gustava,Gustavovi,Gustava,Gustave,Gustavovi,Gustavem,,vzor pán
+křestní jména,krestni,F,Hedviga,Hedviga,Hedvigy,Hedvize,Hedvigu,Hedvigo,Hedvize,Hedvigou,,vzor žena
+křestní jména,krestni,M,Ignác,Ignác,Ignáce,Ignácovi,Ignáce,Ignáci,Ignácovi,Ignácem,,vzor pán
+křestní jména,krestni,F,Judita,Judita,Judity,Juditě,Juditu,Judito,Juditě,Juditou,,vzor žena
+křestní jména,krestni,M,Kornel,Kornel,Kornela,Kornelovi,Kornela,Kornele,Kornelovi,Kornelem,,vzor pán
+křestní jména,krestni,F,Leontýna,Leontýna,Leontýny,Leontýně,Leontýnu,Leontýno,Leontýně,Leontýnou,,vzor žena
+křestní jména,krestni,F,Naděžda,Naděžda,Naděždy,Naděždě,Naděždu,Naděždo,Naděždě,Naděždou,,vzor žena
+křestní jména,krestni,M,Oliver,Oliver,Olivera,Oliverovi,Olivera,Olivere,Oliverovi,Oliverem,,vzor pán
+křestní jména,krestni,F,Patricie,Patricie,Patricie,Patricii,Patricii,Patricie,Patricii,Patricií,,ženské jméno na -ie
+křestní jména,krestni,M,Quentin,Quentin,Quentina,Quentinovi,Quentina,Quentine,Quentinovi,Quentinem,,cizí jméno skloňované podle pán
+křestní jména,krestni,F,Roxana,Roxana,Roxany,Roxaně,Roxanu,Roxano,Roxaně,Roxanou,,vzor žena
+křestní jména,krestni,F,Vilma,Vilma,Vilmy,Vilmě,Vilmu,Vilmo,Vilmě,Vilmou,,vzor žena

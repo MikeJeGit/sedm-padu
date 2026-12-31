@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sedm-padu"
+version = "0.1.0"
+description = "Skloňování českých jmen a příjmení do 7 pádů, oslovení a určení pohlaví bez externích závislostí."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Mike Oganesjan" },
+]
+keywords = ["czech", "names", "declension", "vocative", "sklonovani", "nlp", "osloveni"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Natural Language :: Czech",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = []
+
+[project.scripts]
+sedm-padu = "sedm_padu.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/MikeJeGit/sedm-padu"
+Repository = "https://github.com/MikeJeGit/sedm-padu"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sedm_padu = ["data/*.json", "data/*.csv"]

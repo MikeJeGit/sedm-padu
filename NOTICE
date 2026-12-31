@@ -1,0 +1,9 @@
+Data Notice:
+
+The source code of this repository is licensed under the MIT License (see `LICENSE`).
+The bundled name corpus (`src/sedm_padu/data/korpus_jmen.csv`) combines
+publicly licensed data from the Czech Statistical Office (CC BY 4.0) and
+Wikidata structured data (CC0 1.0 Universal). See `DATA_SOURCES.md` for full
+provenance, license terms, and required attribution. The merged data was
+corrected by hand (gender of given names, removal of entries that are not names)
+and is not an unmodified statistic of the Czech Statistical Office.
